@@ -1,0 +1,55 @@
+title: "Essential Commands"
+author: "Admin Team"
+signed: true
+holdable: false  # Guide books should not be holdable - open directly only
+pages:
+  - |
+    # 🔧 Essential Commands
+    
+    Here are the most important commands every player should know!
+    
+    **💡 Tip:** Type the command exactly as shown, including the `/`
+  - |
+    ## 🏠 **Basic Commands**
+    
+    `/spawn` - Return to spawn
+    `/home` - Go to your home
+    `/sethome [name]` - Set a home
+    `/delhome [name]` - Delete a home
+    `/homes` - List your homes
+    `/back` - Return to last location
+  - |
+    ## 💬 **Communication**
+    
+    `/msg <player> <message>` - Private message
+    `/r <message>` - Reply to last message  
+    `/mail send <player> <message>` - Send mail
+    `/mail read` - Read your mail
+    `/ignore <player>` - Ignore someone
+  - |
+    ## 🛠️ **Utility Commands**
+    
+    `/kit tools` - Get basic tools
+    `/kit starter` - New player kit
+    `/balance` - Check your money
+    `/pay <player> <amount>` - Send money
+    `/time` - Check server time
+    `/weather` - Check weather
+  - |
+    ## 🏪 **Economy Commands**
+    
+    `/shop` - Open server shop
+    `/warp market` - Player market
+    `/auction <amount>` - Auction held item
+    `/vote` - Vote for server rewards
+    `/daily` - Daily reward bonus
+  - |
+    ## 🎯 **Advanced Commands**
+    
+    `/tpa <player>` - Request teleport
+    `/tpaccept` - Accept teleport
+    `/tpdeny` - Deny teleport
+    `/wild` - Random wilderness teleport
+    `/suicide` - Respawn (lose items!)
+    
+    [← Back to main guide][index]

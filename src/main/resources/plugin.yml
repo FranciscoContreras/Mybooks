@@ -1,0 +1,47 @@
+name: MyBooks
+version: '${project.version}'
+main: com.example.mybooks.MyBooksPlugin
+api-version: 1.13
+author: YourName
+description: Create beautiful in-game books from YAML files with modern formatting
+website: https://github.com/yourusername/my-books
+
+commands:
+  book:
+    description: Give yourself or another player a book
+    usage: /book <book-name> [player]
+    permission: mybooks.book
+    aliases: [givebook, mb]
+  
+  books:
+    description: List all available books
+    usage: /books
+    permission: mybooks.list
+    aliases: [listbooks, booklist]
+  
+  mybooks:
+    description: Main MyBooks command for admin functions
+    usage: /mybooks <reload|help>
+    permission: mybooks.admin
+    aliases: [mb-admin]
+
+permissions:
+  mybooks.*:
+    description: Gives access to all MyBooks commands
+    children:
+      mybooks.admin: true
+      mybooks.book: true
+      mybooks.list: true
+    default: op
+  
+  mybooks.admin:
+    description: Allows access to admin commands like reload
+    default: op
+  
+  mybooks.book:
+    description: Allows giving books to players
+    default: true
+  
+  mybooks.list:
+    description: Allows listing available books
+    default: true

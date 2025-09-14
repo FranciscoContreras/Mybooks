@@ -1,0 +1,73 @@
+title: "Land Claims Guide"
+author: "Admin Team"
+signed: true
+auto-split: true
+max-chars-per-page: 300
+content: |
+  # 🏠 Land Claims System
+  
+  Our server uses **GriefPrevention** to protect your builds from griefers and thieves.
+  
+  ## Getting Started
+  
+  When you first join, you get **100 claim blocks** for free! You earn more by playing:
+  - **1 block per hour** of playtime
+  - **Bonus blocks** from voting
+  - **Purchase blocks** with in-game money
+  
+  ---
+  
+  ## How to Claim Land
+  
+  **Step 1:** Get a **Golden Shovel**
+  `/kit tools` or craft one
+  
+  **Step 2:** Right-click two corners
+  - First corner: Right-click with shovel
+  - Second corner: Right-click opposite corner
+  - Your land is now protected!
+  
+  **Step 3:** Manage your claim
+  - `/trust <player>` - Give building access
+  - `/untrust <player>` - Remove access
+  - `/abandonclaim` - Delete current claim
+  
+  ---
+  
+  ## Claim Types
+  
+  **🏡 Residential Claims**
+  - Protect your house and chests
+  - Allow trusted players to build
+  - Automatic animal protection
+  
+  **🏪 Commercial Claims** 
+  - For shops and public buildings
+  - Different trust levels available
+  - Can set up chest shops
+  
+  **🌾 Farm Claims**
+  - Protect crops and animals
+  - Prevent trampling and theft
+  - Automatic growth protection
+  
+  ---
+  
+  ## Important Tips
+  
+  ⚠️ **Claims expire** after 60 days of inactivity
+  💡 **Subdivide claims** for better organization
+  🔒 **Chests auto-protect** in claims
+  📏 **Minimum size:** 10x10 blocks
+  🎯 **Max claims:** 10 per player
+  
+  ---
+  
+  ## Need Help?
+  
+  - `/claimslist` - See all your claims
+  - `/claiminfo` - Details about current claim  
+  - `/buyclaimblocks <amount>` - Purchase more blocks
+  - Ask staff if you're stuck!
+  
+  [← Back to main guide][index]

@@ -1,0 +1,8 @@
+com/example/mybooks/config/ConfigManager.class
+com/example/mybooks/commands/BookCommand.class
+com/example/mybooks/book/BookManager.class
+com/example/mybooks/commands/BooksCommand.class
+com/example/mybooks/commands/MyBooksCommand.class
+com/example/mybooks/util/TextFormatter.class
+com/example/mybooks/MyBooksPlugin.class
+com/example/mybooks/book/Book.class

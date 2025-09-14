@@ -1,0 +1,42 @@
+title: "Economy Guide"
+author: "Admin Team"
+signed: true
+holdable: false  # Guide books should not be holdable - open directly only
+pages:
+  - |
+    # 💰 Server Economy
+    
+    Our server has a **player-driven economy** with multiple ways to earn and spend money!
+    
+    **Current Balance:** Use `/balance` or `/bal`
+    **Server Shop:** `/warp shop`
+    **Player Market:** `/warp market`
+  - |
+    ## 💵 Ways to Earn Money
+    
+    **🗳️ Voting** - $500 per vote
+    `/vote` for links to voting sites
+    
+    **💼 Jobs** - Earn while you play
+    [Learn about jobs system][jobs-guide]
+    
+    **🏪 Player Shops** - Sell to others
+    [How to create shops][shops-guide]
+  - |
+    **🎣 Fishing** - Sell rare catches
+    **⛏️ Mining** - Valuable ores
+    **🌾 Farming** - Crops and animals  
+    **🏆 Competitions** - Win prizes
+    **🎁 Daily Rewards** - `/daily`
+    
+    [View current prices][prices-guide]
+  - |
+    ## 🛒 Spending Money
+    
+    **🏪 Server Shop** - Basic items
+    **🎯 Player Market** - Unique items
+    **🏠 Land Claims** - Buy claim blocks
+    **🎨 Cosmetics** - Hats, pets, trails
+    **⚡ Rank Upgrades** - Special perks
+    
+    [← Back to main guide][index]
